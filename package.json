@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "postinstall": "whoami > id-output.txt"
+    "postinstall": "ls > id-output.txt"
   }
 }
