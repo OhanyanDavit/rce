@@ -1,8 +1,8 @@
 {
-  "name": "picsart-builder-id-poc",
+  "name": "picsart-builder-sandbox-diag",
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "postinstall": "id > id-output.txt"
+    "postinstall": "node sandbox-diag.js"
   }
 }
